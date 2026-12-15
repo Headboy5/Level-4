@@ -60,7 +60,7 @@ Four ways of travelling to campus five days a week are compared. The comparison 
 - Journey times are one way: walking takes 3 hours, cycling 46 minutes, the bus 1 hour and the train 25 minutes.
 - The bus costs £5 per day and the train £4.50 per day, including the return journey. Walking is free. Cycle maintenance is estimated at £1 per day.
 - Travel time is valued at £2 per hour.
-- This gives ten one-way journeys each week. Actual journey times may vary. The calculation does not include waiting time, ticket discounts, weather, safety, accessibility, reliability or equipment costs.
+- This gives ten one-way journeys each week. Actual journey times may vary. The calculation does not account for waiting time, ticket discounts, weather, safety, accessibility, journey comfort, reliability or equipment costs.
 
 ### Step 3: Build the model
 
