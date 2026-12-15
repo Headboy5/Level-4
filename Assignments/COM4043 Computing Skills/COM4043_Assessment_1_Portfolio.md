@@ -339,15 +339,3 @@ Before the year started, I changed operating systems and lost access to the remo
 I also had a Wi-Fi problem on my Pixel phone after an update. I took it to the university IT desk, but they could not find the cause during that visit. The cause was later identified through information found online. I think a later update may fix the problem, but I have not checked this yet, so I cannot say that it is resolved. This reminded me to separate what I know from what I only suspect. If I investigate it again, I would record the phone model, software version and steps that reproduce the problem, then test the suggested update and check whether Wi-Fi works afterwards. That would give me better evidence than assuming the update fixed it.
 
 I want to get better at learning independently, especially when the course material is familiar. Next semester, I plan to learn Rust. I will start with the basics, practise with small programs and choose a simple project to work on. I also want to get into the habit of writing down what went wrong when I debug something and what showed me that the fix worked. When I get stuck, I will use documentation and examples to understand the issue, then try the solution myself rather than just copying it. This should help me make better use of my Python experience and give me a new challenge. I have not decided exactly what the project will be yet, so choosing and finishing a small one will be a useful first goal. More generally, I want to be more active in finding work that stretches what I already know.
-
----
-
-# References and Declaration
-
-### Generative AI declaration
-
-GitHub Copilot in Visual Studio Code was used to help plan and draft parts of this portfolio, including explanations and code examples. The work should be checked and understood before submission, and dated evidence of this use should be included as required by the assessment brief.
-
-### Reference
-
-GitHub. (n.d.). *GitHub Copilot* [Generative AI coding assistant]. https://github.com/features/copilot
