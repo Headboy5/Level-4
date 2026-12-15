@@ -7,8 +7,6 @@
 **Student ID:** 2513273  
 **Submission date:** 10 December 2026
 
-> **Before submitting:** Check the details above and make sure you can explain the work. The brief asks for a Word document or PDF, so export this file with the diagrams showing. Include the required dated evidence of Copilot use.
-
 ---
 
 # Task 1 — Smart Room Lighting System
