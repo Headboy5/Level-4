@@ -1,6 +1,10 @@
 # Testing Evidence
 
-I tested the programs on 13 December 2026. I checked syntax, normal input, invalid input, boundaries, and the main menu flows.
+I tested the programs on 18 December 2026. I checked syntax, normal input, invalid input, boundaries, and the main menu flows.
+
+## Primary evidence: actual test results
+
+The exact console outputs and pass/fail results are documented in [TEST_RESULTS.md](TEST_RESULTS.md). This document records actual script output for Weeks 4–10, including the Week 4 text-circle result, and does not rely on screenshots.
 
 ## Syntax check
 
@@ -101,11 +105,12 @@ The matrix produced 20 passing process runs. I also checked invalid choices and 
 
 The menu-based files use a loop, an exit option, and `match/case` where allowed. The Week 10 PII file keeps to the worksheet rule of not using user-defined functions or classes.
 
-## Screenshot Evidence
+## Screenshot Evidence (supplementary)
 
-The following PNG images show console output from the tested programs:
+The following PNG images are supplementary evidence in addition to the actual outputs in [TEST_RESULTS.md](TEST_RESULTS.md):
 
 - [Week 4 boundaries](screenshots/week4_boundaries.png)
+- [Week 4 exercises: list total, validation, plus-minus, and circle](screenshots/week4_exercises.png)
 - [Week 5 combined worksheet evidence](screenshots/week5_combined.png)
 - [Week 6 library operations](screenshots/week6_library.png)
 - [Week 7 string stage](screenshots/week7_strings.png)
